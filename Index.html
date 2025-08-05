@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Cintaku</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffe6f0;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      color: #c70039;
+    }
+
+    .container {
+      padding: 50px 20px;
+    }
+
+    img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      animation: fadeIn 2s ease-out;
+    }
+
+    h1 {
+      margin-top: 20px;
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 20px;
+      margin-top: 10px;
+      animation: fadeInUp 2s ease-out;
+    }
+
+    .heart {
+      font-size: 48px;
+      animation: pulse 1.5s infinite;
+    }
+
+    audio {
+      margin-top: 30px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="gambar.jpg" alt="Foto Pacarku">
+    <div class="heart">❤️</div>
+    <h1>Hai Cintaku</h1>
+    <p>
+      Aku bersyukur setiap hari karena memilikimu.<br>
+      Kamuuu adalah wanita terbaik yang pernah ku temuin.<br>
+      Aku mencintaimu sepenuh hati 💞
+    </p>
+    <audio src="suara.m4a" autoplay></audio>
+  </div>
+</body>
+</html>
